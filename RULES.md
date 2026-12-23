@@ -50,8 +50,7 @@
 | CAT-01 | **Sibling** | **+2 bonus percentage points** | Required (verified by office) | Section 7.1 (R5), Section 11 (Rule 6) |
 | CAT-02 | **Staff Ward** | **+2 bonus percentage points** | Required (verified by office) | Section 7.1 (R5), Section 11 (Rule 6) |
 | CAT-03 | **Sports Quota** | Decided by the **Principal outside the rounds** | Required (verified by office) | Section 7.1 (R5), Section 11 (Rule 6) |
-| CAT-04 | **Single Girl Child** | *Pending client decision* — observed in legacy Excel file | TBD (see Open Point #4) | Section 8, Section 15 (Point 4) |
-
+| CAT-04 | **Single Girl Child** | Excluded / Not a valid category — ignore per client reply | N/A (not applicable) | Section 8, Section 15 (Point 4) — Veda Client chat |
 ---
 
 ## 5. Waitlist, Acceptance & Explainability Rules
@@ -77,7 +76,7 @@
 ## 7. Open Questions for Client (BRD Section 15)
 | No. | Open Point | Owner | Due |
 |---|---|---|---|
-| 1 | Whether pre-board marks can be used for own students if board results are late | Dr. Bijay Kumar Patnaik (BP) | Day 5 |
-| 2 | Whether **bonus points (+2)** are applied **before or after eligibility** | Mrs. Sasmita Mohanty (SM) | Day 5 |
-| 3 | How to handle **grades without marks** in `KPS_class11_admissions_2026.xlsx` | Mrs. Sasmita Mohanty (SM) | Before loading |
-| 4 | Whether **Single girl child** is a recognized category or not | Dr. Bijay Kumar Patnaik (BP) | Day 7 |
+| 1 | Pre-board marks for own students if board results are delayed (replaced once board results arrive) | Mrs. Sasmita Mohanty (SM) | Resolved (Veda Client chat) |
+| 2 | Bonus points (+2%) applied **after** eligibility check; never makes an ineligible student eligible | Mrs. Sasmita Mohanty (SM) | Resolved (Veda Client chat) |
+| 3 | Rows with letter grades and no numeric marks listed in the load report for office follow-up | Mrs. Sasmita Mohanty (SM) | Resolved (Veda Client chat) |
+| 4 | Single girl child excluded (not a valid category for Kalinga Public School) | Mrs. Sasmita Mohanty (SM) | Resolved (Veda Client chat) |
